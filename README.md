@@ -1,4 +1,4 @@
-# 🏀 Texas WBB Instagram Engagement Analysis
+# Texas Women's Basketball — Multimodal Engagement Analysis
 
 > What should UT Women's Basketball post more of — and why? An end-to-end pipeline from web scraping to content strategy using computer vision, NLP, and classification modeling on 500+ Instagram posts.
 
@@ -6,13 +6,15 @@
 
 ---
 
+[Portfolio case study](https://www.andrewwhitedata.com/ut-womens-basketball-instagram-analysis)
+
 ## Key Findings
 
 | Insight | Detail |
 |---------|--------|
 | **Captions > Images** for predicting engagement | Caption features alone matched the combined model at 64.85% accuracy |
-| **Behind-the-scenes content wins** | Off-court / player moments were the strongest differentiator for high engagement |
-| **Static graphics underperform** | Posters and branded announcements consistently skewed toward low engagement |
+| **Behind-the-scenes content is associated with engagement** | Off-court / player moments were the strongest differentiator for high engagement |
+| **Static graphics skew lower in this sample** | Posters and branded announcements consistently skewed toward low engagement |
 | **Best model: Combined (Vision + Text)** | Same accuracy as captions-only, but better recall on high-engagement posts |
 
 ---
@@ -94,6 +96,8 @@ Prediction alone doesn't explain *why*. **LDA (Latent Dirichlet Allocation)** wa
 ---
 
 ## Content Strategy Recommendations
+
+These are observational findings, not causal estimates. Test the suggested formats prospectively against comparable posting schedules and audience exposure. Likes above the sample median are a proxy for engagement, not an engagement rate.
 
 ### Post more of ✅
 - Players in motion or celebration — emotion and energy
